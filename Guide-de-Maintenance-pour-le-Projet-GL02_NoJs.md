@@ -17,3 +17,19 @@ Maintenez cette documentation pour qu'elle soit à jour et précise.
 ### 2. Normes de Codage
 Adhérez aux meilleures pratiques de codage JavaScript pour assurer la lisibilité et la maintenabilité.
 Documentez les fonctions, les classes et les modules de manière exhaustive.
+
+### 3. Gestion des Dépendances
+Les dépendances JavaScript doivent être régulièrement mises à jour pour garantir la sécurité et les performances.
+Utilisez des outils comme NPM ou Yarn pour gérer ces dépendances.
+
+### 4. Tests et Déploiement
+Établissez des procédures de test rigoureuses pour le JavaScript, incluant des tests unitaires et d'intégration.
+Automatisez le déploiement pour réduire les erreurs humaines et accélérer le processus.
+
+### 5. Maintenance et Évolution
+Priorisez la correction des bugs et la mise à jour des fonctionnalités en fonction des retours des utilisateurs.
+Restez informé des dernières évolutions en JavaScript et intégrez les pratiques pertinentes.
+
+### 6. Documentation
+La documentation doit être claire, concise et régulièrement mise à jour.
+Incluez des guides d'utilisation, des notes de version et des FAQs pour faciliter l'orientation des nouveaux développeurs
