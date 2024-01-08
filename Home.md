@@ -1,3 +1,3 @@
-Welcome to the GL02_NoJs wiki!
+Bienvenue sur le Wiki du projet de l'équipe NoJS traité par l'équipe UTTeam!
 
-![](https://www.bing.com/images/search?view=detailV2&ccid=wFk8SkQV&id=C139CAE6E77211F720853A398EF03F84C3F40CD1&thid=OIP.wFk8SkQVtpKQunq8EtOKjQAAAA&mediaurl=https%3A%2F%2Fwww.utt.fr%2Fuas%2Futt%2FLOGO%2Flogoaveceut.png&cdnurl=https%3A%2F%2Fth.bing.com%2Fth%2Fid%2FR.c0593c4a4415b69290ba7abc12d38a8d%3Frik%3D0Qz0w4Q%252f8I45Og%26pid%3DImgRaw%26r%3D0&exph=74&expw=360&q=utt+logo&simid=608018287117029668&form=IRPRST&ck=95D611006F6589E26866944C888149C8&selectedindex=4&itb=1&ajaxhist=0&ajaxserp=0&pivotparams=insightsToken%3Dccid_qByHarYN*cp_ECB7392B5B6217B6CADA8830A91A594A*mid_ECF6F997249AE570366953C51C4FE8203F149773*simid_608016178286444121*thid_OIP.qByHarYNXwpjUFzHOPhlgQGfCW&vt=0&sim=11&iss=VSI&ajaxhist=0&ajaxserp=0)
+![](https://www.ecteg.eu/wp-content/uploads/membersLogos/UTT.png)
