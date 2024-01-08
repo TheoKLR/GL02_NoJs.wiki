@@ -13,3 +13,7 @@ Vérifiez régulièrement pour des mises à jour ou des changements nécessaires
 #### Documentation (*.txt)
 Contient des informations essentielles sur le projet.
 Maintenez cette documentation pour qu'elle soit à jour et précise.
+
+### 2. Normes de Codage
+Adhérez aux meilleures pratiques de codage JavaScript pour assurer la lisibilité et la maintenabilité.
+Documentez les fonctions, les classes et les modules de manière exhaustive.
