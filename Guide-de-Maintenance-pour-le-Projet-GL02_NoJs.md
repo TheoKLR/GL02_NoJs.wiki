@@ -5,6 +5,8 @@ Ce guide est destiné aux développeurs et aux équipes de maintenance travailla
 #### JavaScript (*.js)
 Le code source principal est écrit en JavaScript.
 Assurez-vous de comprendre l'architecture et la logique métier implémentée.
+#### Données (*.gift)
+Ces fichiers sont les données qui sont manipuler par le code source principal.
 #### Configuration (*.json)
 Ces fichiers définissent les configurations du projet, telles que les dépendances et les paramètres de l'environnement.
 Vérifiez régulièrement pour des mises à jour ou des changements nécessaires.
