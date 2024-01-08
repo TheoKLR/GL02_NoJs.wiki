@@ -1,1 +1,1 @@
-# guide destiné aux développeurs
+# Guide de Maintenance pour le Projet GL02_NoJs
