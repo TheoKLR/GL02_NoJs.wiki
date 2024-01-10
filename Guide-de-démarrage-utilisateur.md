@@ -24,9 +24,9 @@ L'interface utilisateur se fait via ligne de commande, cette interface comprend 
 ## 4. Utilisation de base  
 Pour commencer, lancez l'application en utilisant la commande node Connexion.js dans votre invite de commande. Ceci ouvrira la fenêtre principale de l'application, vous donnant accès au menu principal et aux différentes fonctionnalités.
 Pour créer un nouveau test :
-*Sélectionnez l'option "Créer un nouveau test" dans le menu principal.
-*Suivez les instructions à l'écran pour saisir les informations du test, y compris le titre et les questions.
-*Utilisez l'assistant intégré pour formater vos questions conformément au format GIFT.
+* Sélectionnez l'option "Créer un nouveau test" dans le menu principal.
+* Suivez les instructions à l'écran pour saisir les informations du test, y compris le titre et les questions.
+* Utilisez l'assistant intégré pour formater vos questions conformément au format GIFT.
 ## 5. Résolution des problèmes courants  
 Pour toute question où bug lié à l'utilisation plusieurs solutions s'offrent à vous:
 * Contacter NoJS, l'équipe ayant développé le logiciel. _**nathan.boutevillain@utt.fr**_
