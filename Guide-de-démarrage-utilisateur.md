@@ -29,6 +29,17 @@ Pour créer un nouveau test :
 * Suivez les instructions à l'écran pour saisir les informations du test, y compris le titre et les questions.
 * Utilisez l'assistant intégré pour formater vos questions conformément au format GIFT.
 
+Pour modifier un test existant :
+* Choisissez "Modifier un test existant" dans le menu.
+* Sélectionnez le test que vous souhaitez modifier parmi la liste affichée.
+* Apportez les modifications nécessaires, en suivant les instructions à l'écran.
+
+Pour consulter la liste des tests disponibles :
+* Optez pour l'option "Voir les tests disponibles" dans le menu principal.
+* Parcourez la liste pour voir les détails des tests stockés dans la banque de données.
+
+Pour quitter l'application, sélectionnez simplement l'option "Quitter" dans le menu principal. Cela fermera l'application et vous ramènera à l'invite de commande standard de votre système.
+
 ## 5. Résolution des problèmes courants  
 Pour toute question où bug lié à l'utilisation plusieurs solutions s'offrent à vous:
 * Contacter NoJS, l'équipe ayant développé le logiciel. _**nathan.boutevillain@utt.fr**_
